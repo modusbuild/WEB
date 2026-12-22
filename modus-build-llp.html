@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MODUS BUILD LLP — Construction, Fabrication & Home Works | Perambra, Kozhikode</title>
+  <meta name="description" content="MODUS BUILD LLP delivers civil construction, welding, electrical, carpentry, demolishing, plumbing, painting, cleaning, plan estimation and 3D works across Kerala." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- FAVICON: ഇവിടെ നിങ്ങളുടെ ലോഗോ ഫയലിന്റെ ലിങ്ക് നൽകുക (ഉദാ: images/logo.png) -->
+  <link rel="icon" href="images/logo.png" type="image/png" />
+
+  <style>
+    :root {
+      --bg: #121213;
+      --bg-card: #1a1918;
+      --bg-elevated: #22201e;
+      --border: #2e2c29;
+      --text: #f5f3ef;
+      --text-muted: #a6a29a;
+      --amber: #d97706;
+      --amber-light: #f59e0b;
+      --brown: #4a3525;
+      --font-heading: 'Space Grotesk', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.24em;
+      color: var(--amber-light);
+    }
+
+    .blueprint-grid {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(18, 18, 19, 0.85);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border: 1px solid var(--amber);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--amber-light);
+      overflow: hidden;
+    }
+
+    .brand-mark img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 15px;
+      letter-spacing: 0.16em;
+      line-height: 1.1;
+    }
+
+    .brand-text span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: 0.28em;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    nav a {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--text-muted);
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 24px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      cursor: pointer;
+      transition: all 0.25s;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #121213;
+      font-weight: 600;
+    }
+
+    .btn-primary:hover {
+      background: var(--amber-light);
+      border-color: var(--amber-light);
+    }
+
+    .btn-outline {
+      border-color: var(--amber);
+      color: var(--amber-light);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: var(--amber);
+      color: #121213;
+    }
+
+    .btn-ghost {
+      border-color: rgba(245, 243, 239, 0.3);
+      color: var(--text);
+      background: transparent;
+    }
+
+    .btn-ghost:hover {
+      background: var(--text);
+      color: var(--bg);
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 42px;
+      height: 42px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 140px 0 56px;
+      overflow: hidden;
+      /* IMAGE LINK: ഹീറോ ബാക്ക്ഗ്രൗണ്ട് ചിത്രം ഇവിടെ നൽകുക (images/hero-bg.jpg) */
+      background:
+        linear-gradient(to bottom, rgba(18, 18, 19, 0.8), rgba(18, 18, 19, 0.55), rgba(18, 18, 19, 0.98)),
+        url('images/hero-bg.jpg') center/cover no-repeat,
+        radial-gradient(circle at 75% 25%, rgba(217, 119, 6, 0.16), transparent 45%),
+        var(--bg);
+    }
+
+    .hero-inner {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(2.8rem, 8.5vw, 6.4rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 0.92;
+      letter-spacing: -0.04em;
+      margin-top: 20px;
+    }
+
+    .hero p.lead {
+      max-width: 640px;
+      margin: 26px auto 0;
+      color: rgba(245, 243, 239, 0.82);
+      font-size: 16px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 36px;
+    }
+
+    .hero-strip {
+      margin-top: 56px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--text-muted);
+    }
+
+    /* Sections */
+    section {
+      border-top: 1px solid var(--border);
+      padding: 88px 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 4.5vw, 3.6rem);
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      margin-top: 12px;
+    }
+
+    .section-head p.desc {
+      max-width: 380px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      border-left: 1px solid var(--border);
+    }
+
+    .service-card {
+      padding: 30px 26px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: rgba(18, 18, 19, 0.65);
+      transition: background 0.25s, border-color 0.25s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      background: var(--bg-card);
+    }
+
+    .service-num {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      color: var(--amber-light);
+    }
+
+    .service-card h3 {
+      font-family: var(--font-heading);
+      font-size: 19px;
+      margin-top: 20px;
+      line-height: 1.25;
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-top: 10px;
+      flex: 1;
+    }
+
+    .service-tags {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: rgba(166, 162, 154, 0.8);
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      margin-top: 40px;
+    }
+
+    .project-card.featured {
+      grid-column: span 2;
+    }
+
+    .project-media {
+      position: relative;
+      background: var(--bg-elevated);
+      overflow: hidden;
+      aspect-ratio: 16/10;
+      border: 1px solid var(--border);
+    }
+
+    .project-card.featured .project-media {
+      aspect-ratio: 21/9;
+    }
+
+    .project-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s;
+    }
+
+    .project-card:hover .project-media img {
+      transform: scale(1.03);
+    }
+
+    .project-badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: rgba(18, 18, 19, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 5px 10px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .project-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .project-meta h3 {
+      font-family: var(--font-heading);
+      font-size: 22px;
+    }
+
+    .project-meta span {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--text-muted);
+    }
+
+    .project-card p {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-top: 6px;
+    }
+
+    /* Stats */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--border);
+      border-left: 1px solid var(--border);
+      margin-top: 48px;
+    }
+
+    .stat-box {
+      padding: 28px 24px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-card);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 42px;
+      color: var(--amber-light);
+      line-height: 1;
+    }
+
+    .stat-box span {
+      display: block;
+      margin-top: 10px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-muted);
+    }
+
+    /* Process */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 48px;
+    }
+
+    .process-list {
+      list-style: none;
+      border-top: 1px solid var(--border);
+    }
+
+    .process-list li {
+      display: flex;
+      gap: 24px;
+      padding: 26px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .process-list h3 {
+      font-family: var(--font-heading);
+      font-size: 20px;
+    }
+
+    .process-list p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    /* Quote Form */
+    .quote-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 32px;
+    }
+
+    .service-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .pill {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 9px 14px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .pill.active,
+    .pill:hover {
+      border-color: var(--amber);
+      color: var(--amber-light);
+      background: rgba(217, 119, 6, 0.1);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .full {
+      grid-column: span 2;
+    }
+
+    label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 12px 14px;
+      font-family: var(--font-body);
+      font-size: 14px;
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--amber);
+    }
+
+    .form-status {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--amber-light);
+      display: none;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--bg-card);
+      padding: 64px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 36px;
+    }
+
+    .footer-grid ul {
+      list-style: none;
+      margin-top: 16px;
+    }
+
+    .footer-grid li {
+      margin-bottom: 10px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .footer-grid a:hover {
+      color: var(--amber-light);
+    }
+
+    .footer-bottom {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--text-muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      nav, .nav-phone { display: none; }
+      .mobile-toggle { display: inline-flex; align-items: center; justify-content: center; }
+      .two-col, .footer-grid { grid-template-columns: 1fr; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .project-card.featured { grid-column: span 1; }
+      .project-card.featured .project-media { aspect-ratio: 16/10; }
+      .hero-strip, .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 600px) {
+      .form-grid { grid-template-columns: 1fr; }
+      .full { grid-column: span 1; }
+      .nav-actions .btn-outline { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <span class="brand-mark">
+          <!-- IMAGE LINK: ലോഗോ ഇമേജ് ഇവിടെ നൽകുക -->
+          <!-- <img src="images/logo.png" alt="MODUS BUILD LLP Logo" /> -->
+          M
+        </span>
+        <span class="brand-text">
+          <strong>MODUS BUILD</strong>
+          <span>LLP · Perambra, Kozhikode</span>
+        </span>
+      </a>
+
+      <nav id="desktop-nav">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- നിങ്ങളുടെ യഥാർത്ഥ ഫോൺ നമ്പർ ഇവിടെ മാറ്റുക -->
+        <a href="tel:+919000000000" class="nav-phone" style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);">+91 90000 00000</a>
+        <a href="#quote" class="btn btn-outline">Get a Quote</a>
+        <button class="mobile-toggle" id="menuBtn" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-label="MODUS BUILD LLP">
+      <div class="container">
+        <div class="hero-inner">
+          <p class="eyebrow">MODUS BUILD LLP · Perambra, Kozhikode · Kerala</p>
+          <h1>Build With<br />Modus</h1>
+          <p class="lead">
+            Civil construction, welding, electrical, carpentry, demolishing, plumbing, painting, deep cleaning, plan estimation &amp; 3D works — one team, one contract, from soil to handover.
+          </p>
+          <div class="hero-cta">
+            <a href="#quote" class="btn btn-primary">Request a Quote</a>
+            <a href="#projects" class="btn btn-ghost">See Recent Work</a>
+          </div>
+        </div>
+        <div class="hero-strip">
+          <span>Perambra · Kozhikode</span>
+          <span>Across all 14 districts</span>
+          <span>10 Trades &amp; Services</span>
+          <span>1-Year Workmanship Warranty</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="blueprint-grid">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Service Matrix / 10 Services</p>
+            <h2>One contract.<br />Every trade.</h2>
+          </div>
+          <p class="desc">
+            From 3D visualization and plan estimation to full civil construction, fabrication, MEP, and post-build cleaning — handled in-house under one supervisor.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-num">01</span>
+            <h3>Civil Construction</h3>
+            <p>Turnkey residential and commercial builds from foundation and RCC to plastering, tiling and final handover.</p>
+            <ul class="service-tags"><li>New Homes</li><li>RCC Structure</li><li>Turnkey</li></ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">02</span>
+            <h3>Welding &amp; Fabrication</h3>
+            <p>Custom gates, grills, staircases, railings, roof trusses and structural steel fabricated and erected on site.</p>
+            <ul class="service-tags"><li>MS &amp; SS</li><li>Gates &amp; Grills</li><li>Roof Trusses</li></ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">03</span>
+            <h3>Electrical Works</h3>
+            <p>Safe concealed wiring, DB panels, architectural lighting layouts, inverter backups and fault diagnostics.</p>
+            <ul class="service-tags"><li>Concealed Wiring</li><li>DB Panels</li><li>Lighting</li></ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">04</span>
+            <h3>Carpentry &amp; Joinery</h3>
+            <p>Modular kitchens, wardrobes, doors, window frames, wooden panelling and custom interior furnishings.</p>
+            <ul class="service-tags"><li>Modular Kitchen</li><li>Wardrobes</li><li>Doors &amp; Frames</li></ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">05</span>
+            <h3>Demolishing &amp; Site Prep</h3>
+            <p>Controlled demolition, structural strip-outs, debris clearance and land levelling ready for reconstruction.</p>
+            <ul class="service-tags"><li>Controlled Demo</li><li>Debris Removal</li><li>Site Prep</li></ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">06</span>
+            <h3>Plumbing &amp; Sanitary</h3>
+            <p>Complete water supply lines, concealed bathroom fittings, drainage systems, pump setups and leak fixes.</p>
+            <ul class="service-tags"><li>CPVC / UPVC</li><li>Sanitaryware</li><li>Leak Repairs</li></ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">07</span>
+            <h3>Painting &amp; Finishing</h3>
+            <p>Putty, primer, texture finishes, monsoon-proof exterior coatings and wood polishing built for Kerala weather.</p>
+            <ul class="service-tags"><li>Interior &amp; Exterior</li><li>Waterproofing</li><li>Polish</li></ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">08</span>
+            <h3>Cleaning &amp; Facility Management</h3>
+            <p>Post-construction deep cleaning, tank &amp; terrace wash, and ongoing maintenance for homes and commercial spaces.</p>
+            <ul class="service-tags"><li>Deep Cleaning</li><li>Tank Wash</li><li>Maintenance</li></ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">09</span>
+            <h3>Plan &amp; Cost Estimation</h3>
+            <p>Detailed 2D floor plans, BOQs, material quantity take-offs and transparent line-by-line budget estimates.</p>
+            <ul class="service-tags"><li>2D Plans</li><li>BOQ</li><li>Budgeting</li></ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">10</span>
+            <h3>3D Design &amp; Works</h3>
+            <p>Photorealistic 3D exterior elevations, interior renders and walkthrough concepts before construction begins.</p>
+            <ul class="service-tags"><li>3D Elevation</li><li>Interior Renders</li><li>Walkthroughs</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Recent Work / Kerala</p>
+            <h2>Built, fitted,<br />handed over.</h2>
+          </div>
+          <p class="desc">
+            Selected projects showcasing turnkey homes, interior renovations, steel fabrication and 3D design concepts.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card featured">
+            <div class="project-media">
+              <!-- IMAGE LINK: പ്രോജക്ട് 1 ചിത്രം (images/project-1.jpg) -->
+              <img src="images/project-1.jpg" alt="Modern Residence in Kozhikode" onerror="this.style.display='none'" />
+              <span class="project-badge">New Build · Turnkey</span>
+            </div>
+            <div class="project-meta">
+              <h3>Perambra Contemporary Residence</h3>
+              <span>Kozhikode · 2026</span>
+            </div>
+            <p>A 2,400 sq ft family home delivered from 3D concept and plan estimation through final coat and deep clean.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <!-- IMAGE LINK: പ്രോജക്ട് 2 ചിത്രം (images/project-2.jpg) -->
+              <img src="images/project-2.jpg" alt="Interior & Carpentry Work" onerror="this.style.display='none'" />
+              <span class="project-badge">Renovation · Carpentry</span>
+            </div>
+            <div class="project-meta">
+              <h3>Modern Living &amp; Kitchen Remodel</h3>
+              <span>Kozhikode · 2025</span>
+            </div>
+            <p>Complete strip-out, concealed electrical, modular carpentry, painting and lighting upgrade.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <!-- IMAGE LINK: പ്രോജക്ട് 3 ചിത്രം (images/project-3.jpg) -->
+              <img src="images/project-3.jpg" alt="Structural Steel Shed" onerror="this.style.display='none'" />
+              <span class="project-badge">Structural Steel</span>
+            </div>
+            <div class="project-meta">
+              <h3>Commercial Truss &amp; Fabrication</h3>
+              <span>Kerala · 2025</span>
+            </div>
+            <p>Heavy-duty steel frame fabricated in-house, welded and erected on schedule with weatherproof coating.</p>
+          </article>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box"><strong>11+</strong><span>Years of experience</span></div>
+          <div class="stat-box"><strong>240+</strong><span>Sites delivered</span></div>
+          <div class="stat-box"><strong>10</strong><span>Services under one roof</span></div>
+          <div class="stat-box"><strong>14</strong><span>Districts in Kerala</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" style="background:var(--bg-card);">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">How We Work</p>
+          <h2 style="font-family:var(--font-heading);font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;margin-top:12px;">No surprises<br />after the quote.</h2>
+          <p style="margin-top:18px;color:var(--text-muted);font-size:14px;max-width:340px;">
+            Every project follows four clear steps—from initial measurement and 3D/plan estimation to final handover.
+          </p>
+        </div>
+        <ol class="process-list">
+          <li>
+            <span class="service-num">01</span>
+            <div>
+              <h3>Site Visit &amp; Briefing</h3>
+              <p>We visit your site in Perambra, Kozhikode or anywhere in Kerala to take measurements and understand your requirements.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-num">02</span>
+            <div>
+              <h3>Plan Estimation &amp; 3D Concept</h3>
+              <p>A transparent, line-by-line written quote covering labour, materials and timeline—paired with optional 3D visuals.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-num">03</span>
+            <div>
+              <h3>Coordinated Execution</h3>
+              <p>One dedicated supervisor manages all trades—civil, steel, electrical, carpentry, plumbing and painting—with regular updates.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-num">04</span>
+            <div>
+              <h3>Deep Clean &amp; Handover</h3>
+              <p>Joint walkthrough, post-construction deep cleaning and a 1-year workmanship warranty on everything we build.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Quote / Booking Section -->
+    <section id="quote" class="blueprint-grid">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">Book a Consultation / Quote</p>
+          <h2 style="font-family:var(--font-heading);font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.02;margin-top:12px;">Tell us what<br />needs building.</h2>
+          <p style="margin-top:18px;color:var(--text-muted);font-size:14px;max-width:380px;">
+            Select the services you need and send your details. Our team will contact you to schedule a site visit and prepare a written estimate.
+          </p>
+          <ul style="list-style:none;margin-top:32px;padding-top:24px;border-top:1px solid var(--border);font-size:14px;line-height:2.2;">
+            <li><strong>Phone:</strong> <a href="tel:+919000000000" style="color:var(--amber-light);">+91 90000 00000</a></li>
+            <li><strong>Email:</strong> <a href="mailto:hello@modusbuild.in" style="color:var(--text-muted);">hello@modusbuild.in</a></li>
+            <li><strong>Location:</strong> Perambra, Kozhikode, Kerala</li>
+          </ul>
+        </div>
+
+        <div class="quote-box">
+          <form id="quoteForm">
+            <label>01 — Select Services Needed</label>
+            <div class="service-pills" id="servicePills">
+              <button type="button" class="pill">Civil Construction</button>
+              <button type="button" class="pill">Welding &amp; Fabrication</button>
+              <button type="button" class="pill">Electrical</button>
+              <button type="button" class="pill">Carpentry</button>
+              <button type="button" class="pill">Demolishing</button>
+              <button type="button" class="pill">Plumbing</button>
+              <button type="button" class="pill">Painting</button>
+              <button type="button" class="pill">Cleaning &amp; FM</button>
+              <button type="button" class="pill">Plan Estimation</button>
+              <button type="button" class="pill">3D Works</button>
+            </div>
+
+            <div class="form-grid">
+              <div>
+                <label for="name">Your Name *</label>
+                <input id="name" type="text" required placeholder="Full name" />
+              </div>
+              <div>
+                <label for="phone">Phone *</label>
+                <input id="phone" type="tel" required placeholder="+91" />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="you@email.com" />
+              </div>
+              <div>
+                <label for="location">Site Location</label>
+                <input id="location" type="text" placeholder="Perambra / Kozhikode / District" />
+              </div>
+              <div class="full">
+                <label for="budget">Indicative Budget</label>
+                <select id="budget">
+                  <option value="">Not sure yet</option>
+                  <option>Under ₹1 lakh</option>
+                  <option>₹1 – 5 lakh</option>
+                  <option>₹5 – 15 lakh</option>
+                  <option>₹15 – 50 lakh</option>
+                  <option>Above ₹50 lakh</option>
+                </select>
+              </div>
+              <div class="full">
+                <label for="message">Project Details</label>
+                <textarea id="message" rows="4" placeholder="Area (sq ft), floors, work scope, preferred start date..."></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;margin-top:20px;">Send Request</button>
+            <p class="form-status" id="formStatus">Thank you! Your enquiry has been recorded. Our team will contact you within one working day.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand">
+            <span class="brand-mark">M</span>
+            <span class="brand-text">
+              <strong>MODUS BUILD LLP</strong>
+              <span>Perambra · Kozhikode</span>
+            </span>
+          </div>
+          <p style="margin-top:16px;font-size:14px;color:var(--text-muted);max-width:280px;">
+            One team for civil construction, fabrication, electrical, carpentry, plumbing, painting, cleaning, plan estimation and 3D works across Kerala.
+          </p>
+        </div>
+
+        <div>
+          <p class="eyebrow">Contact</p>
+          <ul>
+            <li><a href="tel:+919000000000">+91 90000 00000</a></li>
+            <li><a href="mailto:hello@modusbuild.in">hello@modusbuild.in</a></li>
+            <li>Perambra, Kozhikode, Kerala</li>
+            <li>Mon – Sat · 8:30 am – 6:30 pm</li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="eyebrow">Services</p>
+          <ul>
+            <li><a href="#services">Civil &amp; Fabrication</a></li>
+            <li><a href="#services">Electrical &amp; Plumbing</a></li>
+            <li><a href="#services">Carpentry &amp; Painting</a></li>
+            <li><a href="#services">Plan Estimation &amp; 3D Works</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="eyebrow">Start a Project</p>
+          <p style="margin-top:16px;font-size:14px;color:var(--text-muted);">Share your scope and get a written estimate before work begins.</p>
+          <a href="#quote" class="btn btn-outline" style="margin-top:16px;">Request a Quote</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 MODUS BUILD LLP · Registered in Kerala</span>
+        <span>Perambra · Kozhikode · Across Kerala</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Service pill selection toggle
+    document.querySelectorAll('#servicePills .pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.classList.toggle('active');
+      });
+    });
+
+    // Simple form submit confirmation (Replace with Formspree / backend API when hosting)
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('formStatus').style.display = 'block';
+      this.reset();
+      document.querySelectorAll('#servicePills .pill.active').forEach(p => p.classList.remove('active'));
+    });
+
+    // Mobile menu placeholder toggle
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      const nav = document.getElementById('desktop-nav');
+      if (nav.style.display === 'flex') {
+        nav.style.display = '';
+      } else {
+        nav.style.display = 'flex';
+        nav.style.flexDirection = 'column';
+        nav.style.position = 'absolute';
+        nav.style.top = '76px';
+        nav.style.left = '0';
+        nav.style.right = '0';
+        nav.style.background = '#1a1918';
+        nav.style.padding = '20px';
+        nav.style.borderBottom = '1px solid #2e2c29';
+      }
+    });
+  </script>
+</body>
+</html>
